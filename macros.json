@@ -1,0 +1,17 @@
+{
+  "work": {
+    "description": "Open the coding environment",
+    "steps": [
+      "open vscode",
+      "open cursor",
+      "open chrome https://www.youtube.com/watch?v=_zOjRlVpAOQ&t=41 https://claude.ai"
+    ]
+  },
+  "morning": {
+    "description": "Open morning apps",
+    "steps": [
+      "open chrome",
+      "open calculator"
+    ]
+  }
+}

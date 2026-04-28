@@ -1,0 +1,14 @@
+rich
+pyfiglet
+
+# Voice subsystem (Phase A)
+# Using coqui-tts (community-maintained fork of archived Coqui TTS).
+# Same `TTS` import namespace, but ships prebuilt wheels for Python 3.9-3.12
+# on Windows, so no Visual C++ Build Tools are required.
+coqui-tts>=0.24.1
+# transformers 5.x removed `isin_mps_friendly`, which coqui-tts 0.27.x still
+# imports. Pin to the 4.x line until coqui-tts catches up.
+transformers>=4.41,<5
+sounddevice>=0.4.6
+soundfile>=0.12.1
+numpy

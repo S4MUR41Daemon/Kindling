@@ -1,0 +1,34 @@
+# --- Local user data ---
+data/config.json
+data/memory.json
+data/voice/melina/
+data/voice/cache/
+
+# --- Logs ---
+logs/
+*.log
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.python-version
+
+# --- Editors / IDE / AI tools ---
+.vscode/
+.idea/
+.cursor/
+.claude/settings.local.json
+*.swp
+*.swo
+
+# --- OS junk ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Misc artefacts ---
+*.tmp
+*.bak
